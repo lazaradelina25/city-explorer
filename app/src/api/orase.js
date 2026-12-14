@@ -1,17 +1,10 @@
-const API_URL = 'https://jsonplaceholder.typicode.com'
+const BAZA = 'http://127.0.0.1:3000/api/destinatii'
 
-export async function fetchUsers() {
-  const response = await fetch(`${API_URL}/users`)
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}`)
-  }
-  return response.json()
+export async function getOrase(text) {
+  const url = text ? `${BAZA}?q=${encodeURIComponent(text)}` : BAZA
+  const raspuns = await fetch(url)
+  if (!raspuns.ok) throw new Error('Eroare la căutarea orașelor')
+  return raspuns.json()
 }
 
-export async function fetchUserById(id) {
-  const response = await fetch(`${API_URL}/users/${id}`)
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}`)
-  }
-  return response.json()
-}
+export const cautaOrase = getOrase
