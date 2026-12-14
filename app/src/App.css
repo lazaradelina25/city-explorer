@@ -1,0 +1,203 @@
+/* Layout Principal */
+main {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.4rem;
+  color: #111827;
+}
+
+.rezumat {
+  color: #4b5563;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+/* Formular de Adăugare (Exercițiul 2) */
+.formular {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+}
+
+.formular .camp {
+  flex: 1;
+  min-width: 0;
+}
+
+.formular .camp input {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.formular input.invalid {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.eroare-camp {
+  margin: 0.3rem 0 0 0;
+  font-size: 0.75rem;
+  color: #dc2626;
+}
+
+/* Butoane Generale */
+button {
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 7px;
+  background: #5b3fd9;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: #4c33b8;
+}
+
+button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+/* Câmpul de Căutare (Exercițiul 3a) */
+.cautare {
+  margin-bottom: 1.2rem;
+}
+
+.cautare input {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+/* Grila de Carduri (Exercițiile 1 & 3) - 3 coloane ca în Figura 1 */
+.lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .lista {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+.card {
+  border: 1px solid #d8dbe0;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.1rem;
+  color: #111827;
+}
+
+.card .tara,
+.card .zile {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.card button {
+  margin-top: 0.7rem;
+  width: 100%;
+  background: #5b3fd9;
+}
+
+/* Card Vizitat */
+.card.vizitat {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.card.vizitat button {
+  background: #16a34a;
+}
+
+.card.vizitat button:hover {
+  background: #15803d;
+}
+
+/* Stări de Încărcare, Eroare și Listă Goală (Exercițiile 1b & 3c) */
+.stare {
+  padding: 0.8rem 1rem;
+  border-radius: 9px;
+  background: #eff6ff;
+  color: #1e40af;
+  margin-bottom: 1rem;
+}
+
+.stare.eroare {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.gol {
+  padding: 2rem;
+  border: 2px dashed #d1d5db;
+  border-radius: 9px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.info {
+  padding: 0.8rem;
+  border-radius: 9px;
+  background: #f3f4f6;
+}
+
+/* Panou Statistici (Exercițiul 4 - Depanare CSS corectată) */
+.panou {
+  margin-bottom: 1.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8dbe0;
+  border-radius: 10px;
+}
+
+.panou h2 {
+  margin: 0 0 0.6rem 0;
+  font-size: 1.1rem;
+}
+
+.panou label {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.panou input {
+  width: 70px;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.panou ul {
+  margin: 0.7rem 0 0 0;
+  padding-left: 1.1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
